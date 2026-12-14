@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1a8">
+  <meta name="description" content="A website made for Arzu's 20th birthday.">
+  <meta property="og:title" content="Level 20: A Birthday World Made For My Jaanu">
+  <meta property="og:description" content="Arzu's Birthday World.">
+  <title>A Surprise for Arzu</title>
+
+  <!-- FONT EDIT: Swap these Google Fonts links and the font names in styles.css. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="gate-active">
+  <!-- ============================================================
+       LOGIN PAGE EDITS
+       Search for "LOGIN EDIT" to change the labels, hint, or access details.
+       This is a cute front-end gate, not secure account authentication.
+       ============================================================ -->
+  <div class="entry-gate" id="entryGate" aria-live="polite">
+    <section class="gate-page login-page" id="loginPage" aria-labelledby="loginTitle">
+      <div class="gate-doodles" aria-hidden="true"><span>★</span><span>♡</span><span>+</span><span>⌁</span></div>
+      <form class="login-card" id="loginForm" novalidate>
+        <!-- LOGIN EDIT: Change the tiny label below. -->
+        <p class="gate-kicker">PRIVATE SERVER · INVITE ONLY</p>
+        <!-- LOGIN EDIT: Change the login heading and intro below. -->
+        <h1 id="loginTitle">prove it's really my wifey 😠.</h1>
+        <p class="gate-intro">Checking if it really is my sweet birthday girl 🫶🏼</p>
+                              
+        <label for="gateUsername">Username</label>
+        <div class="gate-input-wrap"><span aria-hidden="true">@</span><input id="gateUsername" name="username" type="text" autocomplete="username" autocapitalize="characters" spellcheck="false" required autofocus></div>
+        <label for="gatePassword">Password</label>
+        <div class="gate-input-wrap"><span aria-hidden="true">✦</span><input id="gatePassword" name="password" type="password" autocomplete="current-password" required><button class="password-toggle" id="passwordToggle" type="button" aria-label="Show password">SHOW</button></div>
+
+        <!-- LOGIN EDIT: Change the hint text below. -->
+        <div class="login-hint"><b>NEED A HINT?</b><p>Username: Your name in Capitals.<br>Password: Your birthdate in DDMMYYYY format</p></div>
+        <p class="gate-error" id="loginError" role="alert"></p>
+        <!-- LOGIN EDIT: Change the button label below. -->
+        <button class="gate-button" type="submit">LOG IN 😈 <span aria-hidden="true">↗</span></button>
+      </form>
+    </section>
+
+    <!-- ==========================================================
+         DISCLAIMER PAGE EDITS
+         Search for "DISCLAIMER EDIT" and replace the paragraphs.
+         Add more <p>...</p> lines inside .disclaimer-copy if needed.
+         ========================================================== -->
+    <section class="gate-page disclaimer-page" id="disclaimerPage" aria-labelledby="disclaimerTitle" hidden>
+      <article class="disclaimer-card">
+        <!-- DISCLAIMER EDIT: Change this small label. -->
+        <p class="gate-kicker">BEFORE YOU ENTER, WIFEY · PLEASE READ</p>
+        <!-- DISCLAIMER EDIT: Change the disclaimer heading. -->
+        <h1 id="disclaimerTitle">disclaimer for,<br>my sweetheart🫶🏼</h1>
+        <div class="disclaimer-copy">
+          <!-- DISCLAIMER EDIT: Replace this paragraph with your first disclaimer paragraph. -->
+          <p>First of all, HAPPIEST BIRTHDAY TO MY WIFEY, YOU ARE FINALLY TWENTTTYYYYYY</p>
+          <!-- DISCLAIMER EDIT: Replace this paragraph with your second disclaimer paragraph. -->
+          <p>Second of all, please donut judge this website much 🥀 It took me 4 months to create this for Ridhanshu, but since he is gone, and u said on call u want a website, I decided to edit this one and recycle it cuz IT IS MY 4 MONTHS OF MEHNAT and I didn't want it to go waste over a randwa.</p>
+          <!-- DISCLAIMER EDIT: Replace this paragraph with your first disclaimer paragraph. -->
+          <p>Third of all, this is my first time making it, and I am really nervous cuz I usually sometimes take advises of AI to help me with me websites, but I wanted this to be entirely handmade cuz this is so special to me, being gifted to someone even more special, MOST SPECIAL.</p>
+           <!-- DISCLAIMER EDIT: Replace this paragraph with your first disclaimer paragraph. -->
+          <p>P.S. please also tell me when i can call u, cuz i have insane lore to tell u, which I am strictly not allowed to tell to strictly you, but I will tell u because you are my wifey, and I hide nothing from you 👽.</p>
+
+          <!-- DISCLAIMER EDIT: Copy a <p> line to add more paragraphs. -->
+        </div>
+        <!-- DISCLAIMER EDIT: Change the closing note below. -->
+        <p class="disclaimer-note">By tapping okay, you confirm you read the note above and are ready to enter.</p>
+        <!-- DISCLAIMER EDIT: Change the button label below. -->
+        <button class="gate-button" id="acceptDisclaimer" type="button">OKAYYY JAANNUUUU, now lemme come in 👽 <span aria-hidden="true">→</span></button>
+      </article>
+    </section>
+  </div>
+
+  <div class="site-content" id="siteContent" aria-hidden="true" inert>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="game-bar">
+    <div class="logo" aria-label="Lovecrafted birthday world">
+      <span class="logo-cube" aria-hidden="true"></span>
+      <span>LOVECRAFTED FOR ARZU</span>
+    </div>
+    <div class="quest-progress" aria-live="polite"><span id="pageLabel">HOME</span><b id="pageCount">01 / 05</b></div>
+    <button class="sound-button" id="soundButton" type="button" aria-pressed="false">
+      <span class="sound-icon" aria-hidden="true">♪</span><span id="soundLabel">party sounds: off</span>
+    </button>
+  </header>
+
+  <main id="home">
+    <div class="story-page is-active" data-story-page="home" aria-labelledby="homeTitle">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="online-dot"></span> SERVER OPEN · 12 DEC 2026</div>
+        <p class="tiny-label">😝achievement unlocked😝</p>
+        <h1 id="homeTitle">LEVEL<br><span>20</span></h1>
+        <p class="hero-sub">🌸A chhotu sa birthday world, built block by block for my wifey who turns 20🌸</p>
+        <div class="hero-actions">
+          <button class="pixel-button primary" data-popup="welcomePopup" type="button">Enter birthday server</button>
+          <button class="pixel-button secondary" data-story-next type="button">Start quest →</button>
+        </div>
+      </div>
+
+      <div class="hero-world reveal" aria-label="A pastel block character in a floral game world">
+        <div class="sunburst"></div>
+        <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="floating-cube cube-a">20</div><div class="floating-cube cube-b">ILY</div>
+        <div class="block-avatar girl" aria-hidden="true">
+          <div class="avatar-hair-back"></div><div class="avatar-hair"></div><div class="avatar-bow"></div><div class="avatar-head"><span></span></div>
+          <div class="avatar-arm left"></div><div class="avatar-body"><b>LVL<br>20</b></div><div class="avatar-skirt"></div><div class="avatar-arm right"></div>
+          <div class="avatar-leg left"></div><div class="avatar-leg right"></div>
+        </div>
+        <div class="lotus lotus-left" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="lily lily-right" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        <div class="game-platform"><span></span><span></span><span></span><span></span></div>
+        <div class="status-card"><span>birthday aura?</span><div><i></i></div></div>
+      </div>
+    </section>
+
+    <section class="countdown-wrap" aria-label="Countdown to the birthday">
+      <div class="marquee"><div>🎂🎂🎂🎂🎂 · RANGDAR ARZU KA BDAY??? · TWENTY ERA · BIRTHDAY PARAS · MORE MASTITEM? · 12.12.2026 · MERI JAANU KA BIG DAY? · HAPPY BIRTHDAY MY SWEETEST TWENTY · I LOOOOVVVEEEEE YOUUUUUUUUU · 🎂🎂🎂🎂🎂 ·&nbsp;</div></div>
+      <div class="countdown section-shell">
+        <div><span id="days">000</span><small>days</small></div><b>:</b>
+        <div><span id="hours">00</span><small>hours</small></div><b>:</b>
+        <div><span id="minutes">00</span><small>mins</small></div><b>:</b>
+        <div><span id="seconds">00</span><small>secs</small></div>
+      </div>
+    </section>
+    </div>
+
+    <section class="wish-section section-shell story-page" id="wish" data-story-page="wish" aria-labelledby="wishPageTitle" hidden>
+      <div class="section-number">QUEST 01 / 03</div>
+      <div class="wish-window reveal">
+        <div class="window-bar"><span><i></i><i></i><i></i></span><strong>BIRTHDAY_WISH.txt</strong><button type="button" data-popup="wishHelp" aria-label="Open editing help">?</button></div>
+        <div class="wish-content">
+          <div class="quest-stamp">MAIN QUEST</div>
+          <h2 id="wishPageTitle">Happiest Birthday to my strongest addiction</h2>
+          <!-- ✎ WISH EDIT: Put your birthday wish inside the empty paragraph below. -->
+          <div class="editable-space" id="birthdayWish">
+          <p>I hope this birthday is kind to you, compassionate, and excessively loving beyond limits, forgiving every past mistake and helping you overcome your future endeavours. You are the joy in my lonely days, the soft and sweet soul that hides beneath a tough exterior shell, walls built too high. I can't recall a single non-funny moment with you, a source of bountiful chaos, the moonlight on a dark night devoid of stars. You are all the joy I could ask, wrapped in the shell of a human who always radiates energy.</p>  
+          <p>I cannot tell you how eagerly I have awaited for this birthday of yours. It's like forever. You are like like the Sun in my solar system, bright and utterly pretty, but also dangerously hot. I am so thankful to the heavens that you were born, and if I am to thank Ridhanshu fo anything he gave me in this life, it'd be you. I never thought I would get so easily attached to someone. I never thought I'd have someone who'd care for me like you do. I never thought anyone would love me so much like you do. You made me feel special and loved, and were there for me when I thought I was all alone, shattered and broken to fine powder.</p>
+          <p>If a star was to be born for every second that I've been grateful for your birth, the sky would be become a cosmos of stars. But even all of them combined can never shine brighter than you. And if one day you lose your shine, and are left alone in the dark, I would gather up all the light inside me, mold it into a moon, and put it gently in your sky. You are literally my world.</p>
+          <p>Your dark hair? The sky. Your eyes? The stars. Your aura? The moon.</p>
+          <p>I will never find words beautiful enought to describe all that you mean to me, but I will spend the rest of my life searching for them. Between seas, galaxies and moon, I was lucky enough to step on the same land, dream under the same stars, and breathe the same air as you.</p>
+          <p>You are the bestie I've been vulnerable in front of, exposed my deepest and darkest secrets to, shared serious and funny moments, been philosophical, idiotic in love and crazily unstable. but never sad. Cuz every moment with you has been the best. And that is the best gift I ever got. So on this birthday of yours, I pray to heavens above, even tho i aint religious, that may you be forever blessed and basked in love. I am aware of your struggles, and I wish for them to all begone as you thrive. I want you to get all the love you deserve, I want you to be the happiest you've ever been, and forever from now on. All I wish for, is that God blesses you just as much as your existence has supported me, and shown me just how fun life can be.</p>
+          </div>
+          <button class="pixel-button primary" data-popup="photoPopup1" type="button">Open memory drop</button>
+        </div>
+        <aside class="inventory">
+          <p>ARZU'S INVENTORY</p>
+          <button data-popup="miniPopup1" type="button"><span>∞</span><small>inside jokes</small></button>
+          <button data-popup="miniPopup2" type="button"><span>20</span><small>new memories</small></button>
+          <button data-popup="miniPopup3" type="button"><span>1</span><small>favourite human</small></button>
+        </aside>
+      </div>
+      <div class="page-advance"><p>Quest 01 complete</p><div class="page-nav-actions"><button class="pixel-button secondary" data-story-back type="button">← Back</button><button class="pixel-button primary" data-story-next type="button">Next quest →</button></div></div>
+    </section>
+
+    <section class="letter-section section-shell story-page" id="letter" data-story-page="letter" aria-labelledby="letterPageTitle" hidden>
+      <div class="section-number">QUEST 02 / 03</div>
+      <div class="letter-layout">
+        <div class="letter-art reveal">
+          <div class="polaroid tilted" role="button" tabindex="0" data-popup="photoPopup2"><div class="photo-slot">ADD<br>PHOTO</div><p>us.zip</p></div>
+          <div class="flower-orbit"><span>LOVE</span></div>
+          <svg class="krishna-mark" viewBox="0 0 240 240" role="img" aria-label="Peacock feather and flute, a symbol of Krishna">
+            <path d="M72 207c35-74 69-112 107-155" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+            <path d="M178 49c-40-17-70 17-47 49 17 23 52 9 55-17 2-13-2-23-8-32Z" fill="#a9e6cc" stroke="currentColor" stroke-width="6"/>
+            <ellipse cx="159" cy="72" rx="16" ry="23" fill="#7d79d8"/><ellipse cx="159" cy="72" rx="7" ry="12" fill="#f8cf66"/>
+            <path d="M45 175 205 129" stroke="#d4a34c" stroke-width="14" stroke-linecap="round"/><path d="m64 162 9 25m93-57 9 25" stroke="#51465f" stroke-width="4"/>
+            <circle cx="97" cy="161" r="4" fill="#51465f"/><circle cx="122" cy="154" r="4" fill="#51465f"/><circle cx="147" cy="147" r="4" fill="#51465f"/>
+          </svg>                     
+          <p class="blessing">for you,<br>my pretty lotus who blooms in the dark.</p>
+        </div>
+        <article class="letter-paper reveal">
+          <div class="tape">ARZU'S BIRTHDAY LETTER</div>
+          <p class="letter-date">12 . 12 . 2026</p>
+          <h2 id="letterPageTitle">A letter for<br>my moon🌸</h2>
+          <!-- ✎ LETTER EDIT: Replace the placeholder inside this div with your full letter. Use <p>...</p> for each paragraph. -->
+          <div class="editable-space" id="birthdayWish">
+            <p>You are the kind of beautiful that makes poets hate their pens, the kind of light that outshines the morning sun, the hush before the storm which is electric and wild and infinite, the kind of wonder that makes time pause breathless in your presence.</p>
+            <p> How can words ever capture what the universe took its sweet time to create?</p>
+            <p>How can ink hold the fire in your eyes, o paper mirror the rhythm of your heart?</p>
+            <p>Even silence speaks your name in echoes,</p>
+            <p>And the wind hums you melody to the trees.</p>
+            <p>If I could steal the sky for you, I'd lace it with golde threads.</p>
+            <p>But even then, it would pale against your glow.</p>
+            <p>You are the symphony that silenced my love for music, the moon that dimmed my desire to shine bright.</p>
+          </div>
+          <div class="signature-line">with all my love, <span>Icarus</span></div>
+          <button class="sticker-button" data-popup="secretPopup" type="button">classified dump<br><b>DO NOT CLICK</b></button>
+        </article>
+      </div>
+      <div class="page-advance"><p>Quest 02 complete</p><div class="page-nav-actions"><button class="pixel-button secondary" data-story-back type="button">← Back</button><button class="pixel-button primary" data-story-next type="button">Next quest →</button></div></div>
+    </section>
+
+    <section class="notes-section story-page" id="notes" data-story-page="notes" aria-labelledby="notesPageTitle" hidden>
+      <div class="section-shell">
+        <div class="notes-heading">
+          <div><div class="section-number">FINAL QUEST / 03</div><h2 id="notesPageTitle">20 love notes<br>for my sweetest 20</h2></div>
+          <p>Tap every block to collect my love.<br><span id="noteProgress">0 / 20 opened</span></p>
+        </div>
+        <!-- ✎ NOTES EDIT: Change each data-note="..." below. Keep the quote marks. -->
+        <div class="notes-grid" id="notesGrid">
+          <button class="note-block pink" data-number="01" data-note="May God bless you"></button>
+          <button class="note-block yellow tall" data-number="02" data-note="Thank you for being born"></button>
+          <button class="note-block mint" data-number="03" data-note="You are my everything btw, wifey"></button>
+          <button class="note-block blue wide" data-number="04" data-note="May success and love and happiness follow you around like a loyal dog on a leash till the end of time"></button>
+          <button class="note-block peach" data-number="05" data-note="I love you sooo muchhh, please stay blesseeddd"></button>
+          <button class="note-block lilac tall" data-number="06" data-note="i wanna put flowers in your hair"></button>
+          <button class="note-block yellow" data-number="07" data-note="You have the prettiest eyes btw"></button>
+          <button class="note-block pink wide" data-number="08" data-note="Your smile feels like a day of warm sun in winter"></button>
+          <button class="note-block mint" data-number="09" data-note="No refunds, I am keeping you forever"></button>
+          <button class="note-block peach tall" data-number="10" data-note="In the most selfish way ever, I hope nobody admires you, like I do"></button>
+          <button class="note-block blue" data-number="11" data-note="As long as I have a heart, you'll always have a home"></button>
+          <button class="note-block lilac wide" data-number="12" data-note="How endearingly piercingly I love you to death"></button>
+          <button class="note-block yellow" data-number="13" data-note="i miss you, please teleport"></button>
+          <button class="note-block mint" data-number="14" data-note="you are a sweet melody in my memory btw"></button>
+          <button class="note-block pink tall" data-number="15" data-note="i love you to the moon and back"></button>
+          <button class="note-block peach wide" data-number="16" data-note="u are the moon to my icarus btw, because the sun burned icarus for loving him, but u make my icarus safe"></button>
+          <button class="note-block mint" data-number="17" data-note="You deserve the world"></button>
+          <button class="note-block yellow" data-number="18" data-note="I would go to war for you, btw"></button>
+          <button class="note-block pink wide" data-number="19" data-note="Please marry me"></button>
+          <button class="note-block blue" data-number="20" data-note="You are worth everything"></button>
+        </div>
+        <div class="page-advance"><p>Final quest complete</p><div class="page-nav-actions"><button class="pixel-button secondary" data-story-back type="button">← Back</button><button class="pixel-button primary" data-story-next type="button">See the finale →</button></div></div>
+      </div>
+    </section>
+
+    <section class="finale section-shell story-page" data-story-page="finale" aria-labelledby="finaleTitle" hidden>
+      <div class="finale-card reveal">
+        <span class="crown">♕</span><p>🪷BIRTHDAY GIRL BADGE AWARDED🪷</p><h2 id="finaleTitle">Happiest, sweetest twenty<br>to my pretty baby</h2>
+        <button class="pixel-button primary" id="celebrateButton" type="button">Deploy celebration</button>
+        <button class="pixel-button secondary finale-home" data-story-home type="button">← Back to home page</button>
+        <small>made with immennssseee amount of love &amp; longing for you</small>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>12 / 12 / 2026</span><p>ONE OF ONE 😝 LIMITED EDITION WIFEY</p><span>QUEST COMPLETE ✓</span></footer>
+
+  <!-- POPUPS: To add an image, replace the .photo-placeholder div with:
+       <img src="images/your-photo.jpg" alt="Describe the memory"> -->
+  <div class="modal" id="welcomePopup" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle" hidden><div class="modal-card game-modal"><button class="modal-close" aria-label="Close">×</button><span class="badge-icon">20</span><p>RARE BADGE FOUND🥹</p><h2 id="welcomeTitle">My wife is officially upgraded.</h2><p>Welcome to the birthday server, meri jaan 🫶🏼. The website has been awaiting for you since months for this day.</p><button class="pixel-button primary modal-ok">Claim badge?</button></div></div>
+  <div class="modal" id="wishHelp" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden><div class="modal-card"><button class="modal-close" aria-label="Close">×</button><p>MASTI MODE</p><h2 id="helpTitle">Click to read them all</h2><p>Click on each icon and item to read everything and see the pictures in each folder and box.</p></div></div>
+
+  <div class="modal" id="photoPopup1" role="dialog" aria-modal="true" aria-label="Memory photo" hidden><div class="modal-card photo-modal"><button class="modal-close" aria-label="Close">×</button><div class="photo-placeholder">YOUR POP-UP<br>IMAGE HERE</div><p>cutie.png</p></div></div>
+  <div class="modal" id="photoPopup2" role="dialog" aria-modal="true" aria-label="Favourite photo" hidden><div class="modal-card photo-modal"><button class="modal-close" aria-label="Close">×</button> <img src="images/your-photo.jpg" alt="Describe the memory"><p>CUTEST.png</p></div></div>
+ 
+ <div class="modal" id="miniPopup1" role="dialog" aria-modal="true" aria-label="love from hubby" hidden><div class="modal-card mini-modal"><button class="modal-close" aria-label="Close">×</button><h2>I LOVE YOU</h2><p>This is my vow to be by your side and love you till the end of time, cuz I am officially married to you.</p></div></div>
+  <div class="modal" id="miniPopup2" role="dialog" aria-modal="true" aria-label="Memories" hidden><div class="modal-card mini-modal"><button class="modal-close" aria-label="Close">×</button><h2>Memory slot unlocked.</h2><p>Flashback to when we both laughed off on calls about the most random stuff ever. May this birthday give you loads of such laughs, and endless joy and happiness.</p></div></div>
+  <div class="modal" id="miniPopup3" role="dialog" aria-modal="true" aria-label="Favourite human" hidden><div class="modal-card mini-modal"><button class="modal-close" aria-label="Close">×</button><h2>Actually goated Wifey.</h2><p>Respectfully, a competition never stood a chance, kween.</p></div></div>
+
+  <div class="modal" id="secretPopup" role="dialog" aria-modal="true" aria-label="Secret lore" hidden><div class="modal-card secret-modal"><button class="modal-close" aria-label="Close">×</button><p>CLASSIFIED</p><h2>Bro clicked it.</h2><p>For your epci birthday gift, I have 2 secrets to spill to you which I can only spill on call, cuz it is TOO classified dump to be sent even as a text</p></div></div>
+
+  <div class="modal" id="notePopup" role="dialog" aria-modal="true" aria-labelledby="noteTitle" hidden><div class="modal-card note-modal"><button class="modal-close" aria-label="Close">×</button><p>LOVE NOTE <span id="noteNumber"></span> / 20</p><h2 id="noteTitle">For my moon 🫶🏼</h2><div id="noteText"></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Celebration deployed!</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
